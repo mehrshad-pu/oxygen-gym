@@ -1,0 +1,22 @@
+@font-face {
+    font-family: yekan;
+    src: url(../font/iranyekanwebbold.ttf) format("truetype");
+}
+body{
+    font-family: yekan;
+}
+
+/* utility */
+.lh-1{
+    line line-height: 30px;
+}
+.lh-2{
+    line line-height: 35px;
+}
+.lh-3{
+    line line-height: 40px;
+}
+
+
+
+/* end of utility */
