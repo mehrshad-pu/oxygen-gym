@@ -20,3 +20,126 @@ body{
 
 
 /* end of utility */
+
+header{
+    height: 100vh;
+background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.8)),url(../image/banner.jpg) ;
+background-position: center;
+background-size: cover;
+background-attachment: fixed;
+}
+.banner{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.span-par{ margin-right: 5px;}
+
+.banner-heading{
+    animation-name: anim;
+    animation-duration: 2s;
+}
+.banner-par{
+    animation-name: anim;
+    animation-duration: 2s;
+    animation-delay:.2s;
+    animation-fill-mode: backwards;
+}
+@keyframes anim {
+   0%{
+    opacity: 0;
+    transform: translateX(-120px);
+
+
+   }
+   100%{
+    opacity: 1;
+    transform: translateX(0px);
+
+
+   } 
+    
+}
+/* navbar */
+.nav-menu{
+    background: linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.5));
+    padding: 30px;
+    transition: all .7s;
+
+}
+.menu-item{
+    font-size: 17px;
+    color: #eee;
+    transition: color .5s;
+}
+.menu-item:hover{
+    font-size: 17px;
+    color: #70aed2
+    ;
+}
+
+.line1 , .line2 , .line3{
+    width: 23px;
+    height: 3px;
+    margin: 5px;
+    transition: all .4s;
+}
+.change .line1{
+    transform: rotate(-45deg) translate(-5px , 6px);
+
+}
+.change .line2{
+    opacity: 0;
+
+}
+.change .line3{
+    transform: rotate(+45deg) translate(-5px , -6px);
+
+}
+.custom-navbar{
+    padding: 5px 30px;
+    background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.8)),url(../image/banner.jpg)  ;
+}
+/* awards */
+.awards{
+    background-color: #151f20;
+}
+.fromleft{
+    animation-name: fromleft;
+    animation-duration: 3s;
+
+}
+.fromright{
+    animation-name: fromright;
+    animation-duration: 3s;
+    animation-fill-mode: backwards;
+
+
+}
+@keyframes fromleft {
+    0%{
+        transform: translateX(-120px);
+        opacity: 0;
+
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+
+    }
+}
+@keyframes fromright {
+    0%{
+        transform: translateX(30px);
+        opacity: 0;
+
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+
+    }
+}
+/* end of  awards */
