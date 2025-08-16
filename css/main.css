@@ -16,8 +16,15 @@ body{
 .lh-3{
     line line-height: 40px;
 }
+.underline{
+    width: 150px;
+    border: 3px solid #eee;
+    margin: auto;
+}
+underline-dark{
+    border: 3px solid #888;
 
-
+}
 
 /* end of utility */
 
@@ -143,3 +150,45 @@ background-attachment: fixed;
     }
 }
 /* end of  awards */
+/* sevices */
+/* end of sevices */
+.card-shadow{
+    box-shadow:5px 8px 20px #444 ;
+
+}
+.heading{
+position: absolute;
+bottom: 50px;
+left: 0px;
+font-size: 25px;
+background-color: #2980b9;
+width: 60%;
+cursor: pointer;
+opacity: .8;
+transition: all .7s;
+}
+.heading:hover{
+    opacity: 1;
+
+}
+/* gallery */
+.gallery-list-item{
+    color: #777 ;
+    cursor: pointer;
+    user-select: none;
+
+
+}
+.active-item{
+    color: #70aed2;
+
+}
+
+
+/* end of gallery */
+/* trainers */
+.trainers{
+    background-color: #151f20;
+}
+
+/* end of trainers */

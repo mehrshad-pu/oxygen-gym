@@ -33,4 +33,33 @@ document.addEventListener('DOMContentLoaded', function () {
       awardimg.classList.remove('fromleft');
     }
   });
+  document.querySelectorAll('.gallery-list-item').forEach(item => {
+    item.addEventListener('click', function() {
+        let value = this.getAttribute('data-filter');
+        
+        // اضافه کردن کلاس active-item به آیتم کلیک شده و حذف از بقیه
+        this.classList.add('active-item');
+        this.parentNode.querySelectorAll('.gallery-list-item').forEach(sibling => {
+            if (sibling !== this) {
+                sibling.classList.remove('active-item');
+            }
+        });
+
+        // فیلتر کردن آیتم‌ها
+        const filterItems = document.querySelectorAll('.filter');
+        if (value === 'all') {
+            filterItems.forEach(element => {
+                element.style.display = 'block';
+            });
+        } else {
+            filterItems.forEach(element => {
+                if (!element.classList.contains(value)) {
+                    element.style.display = 'none';
+                } else {
+                    element.style.display = 'block';
+                }
+            });
+        }
+    });
+});
   
