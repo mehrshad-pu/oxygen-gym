@@ -270,3 +270,60 @@ animation-duration: 2s;
  animation-duration: 2s;   
 }
 /* membership */
+/* contact us  */
+.contact{
+    background: linear-gradient(105deg ,rgba(21,31,32,.8)0% , rgba(21,31,32,.9)50%, transparent 50%) , url(../image/contact.jpg);
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.input{
+    background: transparent;
+    border: none;
+    border-color: transparent;
+    border-radius: 0px;
+    
+    color:white;
+    transition: all .8s; 
+       border-bottom: 2px solid #ccc;
+       margin-bottom: 50px !important;
+
+}
+.input::placeholder{
+    color: white;
+}
+.input:focus{
+    background: transparent;
+    color: white;
+    border: none;
+    border-color: transparent;
+    box-shadow: none;
+    border-bottom: 2px solid #f5593d;
+}
+.submit-button{
+    background-color: #2980b9;
+    color: white;
+    transition: all .3s;
+}
+.submit-button:hover{
+    background-color: white;
+ transform: translateY(-3px);
+}
+
+.label{
+    color: white;
+    display: block;
+    font-size: 13px;
+    margin-top: -105px;
+    margin-right: 4px;
+    transition: all .4s;
+  }
+  
+  .input:placeholder-shown + .label {
+    transform: translate(20px ,20px);
+    opacity: 0;
+    visibility: hidden;
+  }
+  
+  
+  /* end of contact  */
