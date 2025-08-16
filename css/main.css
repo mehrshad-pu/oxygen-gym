@@ -192,3 +192,81 @@ transition: all .7s;
 }
 
 /* end of trainers */
+/* membership */
+.card-1 , .card-2 , .card-3{
+    background: linear-gradient(rgba(0,0,0,.7) , rgba(0,0,0,.6)), url(../image/membership.jpg);
+    background-size: cover;
+    box-shadow: 7px 8px 50px #555;
+    max-width: 370px;
+}
+.card-list-item{
+    border-bottom: 1px groove #fff;
+    width: 55%;
+    margin: auto;
+
+}
+.membership-card-button{
+    background-color: #2980b9;
+    width: 130px;
+    border-radius: 25px;
+    box-shadow: 5px 8px 18px #000;
+    transition: all .4s;
+
+}
+.membership-card-button:hover{
+    background-color: #2980b9;
+    width: 130px;
+    border-radius: 25px;
+    box-shadow: 5px 8px 18px #3498db;
+    transform: translateY(-2px);
+    
+}
+@keyframes movefromleft {
+    0%{
+        transform: translateX(-100px);
+        opacity: 0;
+
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+
+    }
+}
+@keyframes movefromright {
+    0%{
+        transform: translateX(100px);
+        opacity: 0;
+
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+
+    }
+}
+@keyframes movefrombottom {
+    0%{
+        transform: translateY(100px);
+        opacity: 0;
+
+    }
+    100%{
+        transform: translateY(0px);
+        opacity: 1;
+
+    }
+}
+.movefrombottom{
+    animation-name: movefrombottom;
+animation-duration: 2s;
+}
+.movefromright{
+    animation-name: movefromright;
+animation-duration: 2s;
+}
+.movefromleft{
+    animation-name: movefromleft;
+ animation-duration: 2s;   
+}
+/* membership */
